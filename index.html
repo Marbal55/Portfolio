@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marc Guillem | Web Developer & AI Enthusiast</title>
+    <meta name="description" content="Marc Guillem Ballester: desarrollador de aplicaciones web (HTML, CSS, JavaScript, Java, SQL) que aplica la inteligencia artificial a proyectos reales. Valencia.">
+    <meta name="theme-color" content="#0A1226">
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor is-hidden"></div>
+
+    <!-- Navegación -->
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <nav class="navbar">
+        <a href="#home" class="nav-logo magnetic">MGB</a>
+        <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+        <div class="nav-links" id="nav-links">
+            <a href="#about" class="magnetic">SOBRE MÍ</a>
+            <a href="#skills" class="magnetic">STACK</a>
+            <a href="#projects" class="magnetic">PROYECTOS</a>
+            <a href="#trayectoria" class="magnetic">TRAYECTORIA</a>
+            <a href="https://github.com/Marbal55" target="_blank" rel="noopener" class="nav-icon magnetic" aria-label="GitHub (abre en otra pestaña)"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+            <a href="https://www.linkedin.com/in/marc-guillem-ballester" target="_blank" rel="noopener" class="nav-icon magnetic" aria-label="LinkedIn (abre en otra pestaña)"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.54h.05c.53-1 1.82-2.04 3.75-2.04 4 0 4.74 2.63 4.74 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/></svg><span>LinkedIn</span></a>
+            <a href="#contact" class="btn-contact magnetic">CONTACTAR</a>
+        </div>
+    </nav>
+
+    <main id="main">
+        <!-- SECCIÓN 1: HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-container">
+                <div class="hero-left">
+                    <div class="hero-title-wrapper">
+                        <h1 class="hero-title" aria-label="Marc Guillem">
+                            <span class="split-text no-wrap" aria-hidden="true">Marc</span>
+                            <span class="split-text indent no-wrap" aria-hidden="true">Guillem</span>
+                        </h1>
+                    </div>
+                    <div class="hero-subtitle-wrapper">
+                        <p class="hero-subtitle fade-up">
+                            Desarrollador de Aplicaciones Web<br>
+                            & Entusiasta de la IA
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hero-right">
+                    <div class="hero-image-wrapper">
+                        <div class="image-glow"></div>
+                        <img src="./assets/images/FotoMarc.webp" alt="Marc Guillem Ballester" class="hero-image" width="800" height="1200" fetchpriority="high">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator fade-up">
+                <div class="mouse-icon"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: QUIÉN SOY -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title split-text">Quién Soy</h2>
+                    <p class="section-subtitle">Un poco sobre mí</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content fade-up">
+                        <p>Soy desarrollador de aplicaciones web con una gran curiosidad por las nuevas tecnologías y en constante aprendizaje. Me encanta aplicar lo que sé, desde maquetar una interfaz atractiva hasta conectar bases de datos o integrar Inteligencia Artificial en mis proyectos. Me apoyo en la IA para avanzar más rápido y llegar más lejos. Busco retos que me hagan mejorar mi lógica de programación.</p>
+                    </div>
+                    <dl class="about-facts fade-up">
+                        <div><dt>Ubicación</dt><dd>Valencia, España</dd></div>
+                        <div><dt>Lenguas maternas</dt><dd>Español y Valenciano</dd></div>
+                        <div><dt>Otros idiomas</dt><dd>Inglés B2 (en proceso)</dd></div>
+                        <div><dt>Experiencia internacional</dt><dd>Beca Erasmus+ en Perugia, Italia</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: SKILLS -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title split-text">Mi Stack</h2>
+                    <p class="section-subtitle">Lo que estoy aprendiendo y aplicando</p>
+                </div>
+                
+                <div class="skills-grid fade-up">
+                    <div class="skill-category">
+                        <h3>Desarrollo Web</h3>
+                        <div class="skill-tags">
+                            <span class="tag">HTML5 & CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Diseño Responsive</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Datos & IA</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">MySQL / MariaDB</span>
+                            <span class="tag">Integración de APIs</span>
+                            <span class="tag">Modelos LLM</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Herramientas</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Vercel</span>
+                            <span class="tag">Netlify</span>
+                            <span class="tag">Linux</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Competencias</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Aprendizaje continuo</span>
+                            <span class="tag">Resolución de problemas</span>
+                            <span class="tag">Proactividad</span>
+                            <span class="tag">Trabajo en equipo</span>
+                            <span class="tag">Adaptabilidad</span>
+                            <span class="tag">Atención al detalle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: PROYECTOS -->
+        <section class="section section--projects" id="projects">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title split-text">Mis Proyectos</h2>
+                    <p class="section-subtitle">Aplicando la teoría a la práctica</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-year">Proyecto Destacado</span>
+                            <h3>Chatbot de WhatsApp</h3>
+                            <p>Chatbot que recibe los mensajes a través de la API de WhatsApp y registra las incidencias en Zoho Desk mediante su API, de modo que todas queden ordenadas y cuadradas.</p>
+                            <div class="project-tech">Python · API de WhatsApp · API de Zoho Desk</div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-year">Proyecto personal</span>
+                            <h3>Balance</h3>
+                            <p>Aplicación web multiusuario para llevar mis finanzas: cada usuario anota sus inversiones, gastos e ingresos, y todo se guarda en una base de datos de Firebase.</p>
+                            <div class="project-tech">Aplicación web · Multiusuario · Firebase</div>
+                            <a class="project-link" href="https://balance-app-5118b.web.app/" target="_blank" rel="noopener">Ver proyecto <span class="sr">de Balance</span> <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-year">Proyecto personal</span>
+                            <h3>Gestor de Ventas</h3>
+                            <p>Herramienta que creé para mi propio negocio de venta online: controlo el stock de cada producto, anoto las ventas y consulto mis ingresos y gastos en un mismo sitio.</p>
+                            <div class="project-tech">Stock · Ventas · Ingresos y gastos</div>
+                            <a class="project-link" href="https://vortexapp-278cf.web.app/" target="_blank" rel="noopener">Ver proyecto <span class="sr">de Gestor de Ventas</span> <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-year">Web real</span>
+                            <h3>Vistas de Altea</h3>
+                            <p>Web de un apartamento vacacional en Altea, ya publicada y en funcionamiento. Un proyecto real, pensado para presentar el alojamiento a los huéspedes.</p>
+                            <div class="project-tech">Web publicada · vistasdealtea.com</div>
+                            <a class="project-link" href="https://vistasdealtea.com/" target="_blank" rel="noopener">Ver proyecto <span class="sr">de Vistas de Altea</span> <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: TRAYECTORIA CV -->
+        <section class="section" id="trayectoria">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title split-text">Trayectoria</h2>
+                    <p class="section-subtitle">Educación y Evolución</p>
+                    <a href="./assets/Marc-Guillem-CV.pdf" download class="btn-secondary magnetic">Descargar CV</a>
+                </div>
+
+                <h3 class="timeline-group fade-up">Formación</h3>
+                <div class="timeline">
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">09/09/2025 – Actual</span>
+                            <h3>Grado Superior en Desarrollo de Aplicaciones Web (DAW)</h3>
+                            <p>Instituto Educación Secundaria Abastos (Valencia). Formación especializada en lenguajes de marcas, entornos de desarrollo, programación back-end y bases de datos relacionales. Aplico lo que aprendo en proyectos propios para crear aplicaciones web completas.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">09/09/2023 – 21/05/2025</span>
+                            <h3>Grado Medio en Sistemas Microinformáticos y Redes</h3>
+                            <p>Instituto Educación Secundaria Serra Perenxisa (Valencia). Base sólida en sistemas, redes y mantenimiento informático.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="timeline-group fade-up">Experiencia</h3>
+                <div class="timeline">
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">11/05/2025 – 30/05/2025</span>
+                            <h3>Prácticas en empresa · Grado Superior</h3>
+                            <ul class="timeline-list"><li>Creación de páginas web.</li><li>Creación e integración de un chatbot aplicado al flujo de trabajo de la empresa.</li></ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">03/03/2025 – 03/04/2025</span>
+                            <h3>Prácticas de Grado Medio · Beca Erasmus+ (Perugia, Italia)</h3>
+                            <p>Tareas técnicas en un entorno laboral extranjero, con iniciativa, resiliencia y facilidad para integrarme en equipos internacionales.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Navidad 2024 y 2025</span>
+                            <h3>Dependiente de campaña de Navidad</h3>
+                            <p>Ficromic. Atención al cliente en las campañas de Navidad, trabajando en equipo en una época de mucha demanda.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="timeline-group fade-up">Certificados</h3>
+                <div class="timeline">
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">30/09/2026 – 02/10/2026</span>
+                            <h3>Iniciación al Desarrollo con Inteligencia Artificial</h3>
+                            <p>BIG school · Curso de Desarrollo con IA · 4 horas</p>
+                            <a class="cert-link" href="./assets/certificados/Certificado-Iniciacion-Desarrollo-con-IA.pdf" target="_blank" rel="noopener">Ver certificado <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">20/10/2026 – 23/10/2026</span>
+                            <h3>Hacking Ético</h3>
+                            <p>BIG school · «Hacking Ético: de 0 a Hackear Aplicaciones» · 6 horas</p>
+                            <a class="cert-link" href="./assets/certificados/Certificado-Hacking-Etico.pdf" target="_blank" rel="noopener">Ver certificado <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">09/09/2023 – 20/06/2024</span>
+                            <h3>CCNAv7: Introducción a Redes</h3>
+                            <p>Cisco Networking Academy · IES Serra Perenxisa</p>
+                            <a class="cert-link" href="./assets/certificados/Certificado-Cisco-CCNAv7.pdf" target="_blank" rel="noopener">Ver certificado <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">01/10/2026</span>
+                            <h3>Iniciación al Marketing Digital con Inteligencia Artificial</h3>
+                            <p>BIG school · Estrategia, públicos y mensajes, canales y aplicación de la IA al marketing</p>
+                            <a class="cert-link" href="./assets/certificados/Certificado-Marketing-Digital-con-IA.pdf" target="_blank" rel="noopener">Ver certificado <span aria-hidden="true">↗</span><span class="sr"> (se abre en otra pestaña)</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: CONTACTAR -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-box fade-up">
+                    <h2 class="section-title split-text">¿Hacemos equipo?</h2>
+                    <p>Estoy buscando oportunidades para aplicar lo que sé, seguir aprendiendo y colaborar en proyectos interesantes o realizar mis prácticas profesionales. ¡Mándame un mensaje!</p>
+                    <a href="mailto:marcguillemballester05@gmail.com" class="btn-primary magnetic">ENVIAR UN CORREO</a>
+                    <p class="contact-direct"><a href="tel:+34690921619">+34 690 921 619</a><a href="https://www.linkedin.com/in/marc-guillem-ballester" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Marbal55" target="_blank" rel="noopener">GitHub</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Marc Guillem Ballester. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/marc-guillem-ballester" target="_blank" rel="noopener" class="magnetic">LinkedIn</a>
+                <a href="https://github.com/Marbal55" target="_blank" rel="noopener" class="magnetic">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Librerías -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type@0.3.4"></script>
+    <script src="script.js"></script>
+</body>
+</html>
